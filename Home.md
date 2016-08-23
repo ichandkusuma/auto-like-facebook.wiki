@@ -1,3 +1,5 @@
+# How to Install Auto Like Facebook?
+
 ## For Mozilla Firefox
 1. Download and Install Add-on Grease Monkey [https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
 2. Once completed you will be required to restart your Firefox
